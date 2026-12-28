@@ -126,7 +126,11 @@
           "time": 147.28,
           "src": "media/slides/ch00_022.webp",
           "title": "Два силуэта на фоне огня",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.507,
+            0.806
+          ]
         },
         {
           "time": 157.6,
@@ -158,7 +162,11 @@
           "time": 207.12,
           "src": "media/slides/ch00_028.webp",
           "title": "Одинокий костёр в горах",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.409,
+            0.681
+          ]
         }
       ],
       "questions": [
@@ -271,7 +279,11 @@
           "time": 59.8,
           "src": "media/slides/ch01_008.webp",
           "title": "Угроза живой искры",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.31,
+            0.693
+          ]
         },
         {
           "time": 64.66,
@@ -307,7 +319,11 @@
           "time": 116.96,
           "src": "media/slides/ch01_015.webp",
           "title": "Горец с барткой у огня",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.397,
+            0.761
+          ]
         },
         {
           "time": 123.66,
@@ -343,7 +359,11 @@
           "time": 167.56,
           "src": "media/slides/ch01_022.webp",
           "title": "Замерший шаг у огня",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.531,
+            0.646
+          ]
         },
         {
           "time": 170.48,
@@ -369,7 +389,11 @@
           "time": 199.36,
           "src": "media/slides/ch01_027.webp",
           "title": "Шаг за границу огня",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.279,
+            0.647
+          ]
         },
         {
           "time": 205.86,
@@ -415,7 +439,11 @@
           "time": 280.62,
           "src": "media/slides/ch01_036.webp",
           "title": "Тень человека в огне",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.272,
+            0.763
+          ]
         },
         {
           "time": 287.92,
@@ -529,7 +557,11 @@
           "time": 31.92,
           "src": "media/slides/ch02_004.webp",
           "title": "Костёр и корзинка Назара",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.497,
+            0.652
+          ]
         },
         {
           "time": 41.14,
@@ -630,8 +662,7 @@
         {
           "time": 185.98,
           "src": "media/slides/ch02_024.webp",
-          "title": "Спор у ночного огня",
-          "fx": "embers"
+          "title": "Спор у ночного огня"
         },
         {
           "time": 195.64,
@@ -961,8 +992,7 @@
         {
           "time": 199.58,
           "src": "media/slides/ch03_028.webp",
-          "title": "Подвальная допросная при факеле",
-          "fx": "embers"
+          "title": "Подвальная допросная при факеле"
         },
         {
           "time": 211.74,
@@ -1640,7 +1670,11 @@
           "time": 21.42,
           "src": "media/slides/ch06_004.webp",
           "title": "Спасение Ивги из огня",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.254,
+            0.775
+          ]
         },
         {
           "time": 26.96,
@@ -1681,7 +1715,11 @@
           "time": 76.36,
           "src": "media/slides/ch06_012.webp",
           "title": "Просьба остаться в огне",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.193,
+            0.648
+          ]
         },
         {
           "time": 84.4,
@@ -1706,8 +1744,7 @@
         {
           "time": 117.86,
           "src": "media/slides/ch06_017.webp",
-          "title": "Ночь после пожара",
-          "fx": "embers"
+          "title": "Ночь после пожара"
         },
         {
           "time": 123.88,
@@ -3036,7 +3073,11 @@
           "time": 0.0,
           "src": "media/slides/ch11_001.webp",
           "title": "Костёр ведьм в воронке",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.46,
+            0.579
+          ]
         },
         {
           "time": 3.2,
@@ -3052,7 +3093,11 @@
           "time": 20.94,
           "src": "media/slides/ch11_004.webp",
           "title": "Протянутая сквозь огонь рука",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.522,
+            0.646
+          ]
         },
         {
           "time": 35.2,
@@ -3150,7 +3195,11 @@
           "time": 166.78,
           "src": "media/slides/ch11_023.webp",
           "title": "Костёр, Митец и Назар",
-          "fx": "embers"
+          "fx": "embers",
+          "fxPos": [
+            0.534,
+            0.705
+          ]
         },
         {
           "time": 179.3,
@@ -3601,8 +3650,7 @@
         {
           "time": 347.12,
           "src": "media/slides/ch12_042.webp",
-          "title": "Живая искра в бетонном мире",
-          "fx": "embers"
+          "title": "Живая искра в бетонном мире"
         },
         {
           "time": 353.16,
